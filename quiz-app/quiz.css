@@ -1,0 +1,115 @@
+:root {
+    --primary: #be185d;
+    --primary-dark: #9d174d;
+    --text: #1f2937;
+    --border: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background: linear-gradient(135deg, #fce7f3 0%, #f5f3ff 100%);
+    min-height: 100vh;
+}
+
+h2 {
+    max-width: 480px;
+    margin: 0 auto 20px;
+    text-align: center;
+    font-size: 40px;
+    color: var(--primary);
+}
+
+/* The white card in the middle */
+.box {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 32px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    display: block;
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 15px;
+    color: var(--text);
+    background: #f9fafb;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--primary);
+}
+
+button {
+    margin-top: 20px;
+    margin-right: 8px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: var(--primary);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+/* Error / result message */
+.message {
+    margin: 16px 0 0;
+    font-weight: 600;
+    color: #dc2626;
+}
+
+.result {
+    margin: 16px 0 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.question {
+    margin-top: 22px;
+    font-weight: 600;
+}
+
+input[type="radio"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+    vertical-align: middle;
+    accent-color: var(--primary);
+}
+
+.option {
+    display: block;
+    margin: 6px 0;
+    font-weight: 400;
+    cursor: pointer;
+}

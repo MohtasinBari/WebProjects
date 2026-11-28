@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+    <h2>Web Quiz</h2>
+
+    <div class="box">
+
+        <p class="question">1. What does HTML stand for?</p>
+        <label class="option"><input type="radio" name="q1" value="a"> Hyper Text Markup Language</label>
+        <label class="option"><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+        <label class="option"><input type="radio" name="q1" value="c"> Home Tool Markup Language</label>
+
+        <p class="question">2. Which language styles a web page?</p>
+        <label class="option"><input type="radio" name="q2" value="a"> Python</label>
+        <label class="option"><input type="radio" name="q2" value="b"> CSS</label>
+        <label class="option"><input type="radio" name="q2" value="c"> SQL</label>
+
+        <p class="question">3. Which tag makes the biggest heading?</p>
+        <label class="option"><input type="radio" name="q3" value="a"> &lt;h6&gt;</label>
+        <label class="option"><input type="radio" name="q3" value="b"> &lt;head&gt;</label>
+        <label class="option"><input type="radio" name="q3" value="c"> &lt;h1&gt;</label>
+
+        <p class="question">4. Which language makes a page interactive?</p>
+        <label class="option"><input type="radio" name="q4" value="a"> JavaScript</label>
+        <label class="option"><input type="radio" name="q4" value="b"> HTML</label>
+        <label class="option"><input type="radio" name="q4" value="c"> CSS</label>
+
+        <p class="question">5. Which tag creates a link?</p>
+        <label class="option"><input type="radio" name="q5" value="a"> &lt;img&gt;</label>
+        <label class="option"><input type="radio" name="q5" value="b"> &lt;a&gt;</label>
+        <label class="option"><input type="radio" name="q5" value="c"> &lt;link&gt;</label>
+
+        <button onclick="checkQuiz()">Submit</button>
+
+        <p id="error" class="message"></p>
+        <p id="result" class="result"></p>
+    </div>
+
+    <script src="quiz.js"></script>
+</body>
+
+</html>
